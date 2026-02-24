@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>GNS-ELEC - Ingénieur Électricien à Rabat | Solutions Électriques Professionnelles</title>
+    <meta name="description" content="GNS-ELEC: Ingénieur électricien professionnel à Rabat. Installation, maintenance et dépannage électrique. Note 5.0 sur Google. Devis gratuit." />
+    <meta name="keywords" content="électricien Rabat, installation électrique, dépannage électrique, maintenance électrique, ingénieur électricien" />
+    <meta name="author" content="GNS-ELEC" />
+    <meta property="og:title" content="GNS-ELEC - Ingénieur Électricien à Rabat" />
+    <meta property="og:description" content="Solutions électriques professionnelles pour particuliers et entreprises à Rabat" />
+    <meta property="og:type" content="business.business" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script
+      defer
+      src="%VITE_ANALYTICS_ENDPOINT%/umami"
+      data-website-id="%VITE_ANALYTICS_WEBSITE_ID%"></script>
+  </body>
+
+</html>

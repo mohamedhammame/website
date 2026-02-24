@@ -1,0 +1,204 @@
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import FloatingCTA from "@/components/FloatingCTA";
+import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
+import { CheckCircle, Award, Users, Zap } from "lucide-react";
+
+export default function About() {
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      <Header />
+      <FloatingCTA />
+
+      {/* Hero Section */}
+      <section className="pt-32 pb-16 md:pt-40 md:pb-20">
+        <div className="container mx-auto px-4">
+          <h1 className="text-4xl md:text-6xl font-bold mb-6">À Propos de GNS-ELEC</h1>
+          <p className="text-lg text-muted-foreground max-w-2xl">
+            Votre partenaire de confiance pour toutes vos solutions électriques à Rabat depuis des années.
+          </p>
+        </div>
+      </section>
+
+      {/* Company Introduction */}
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="text-3xl md:text-4xl font-bold mb-6">Qui sommes-nous ?</h2>
+              <p className="text-muted-foreground mb-4 leading-relaxed">
+                GNS-ELEC est une entreprise spécialisée dans les services électriques professionnels à Rabat. Avec une équipe d'ingénieurs et de techniciens expérimentés, nous offrons des solutions complètes et fiables pour les particuliers et les entreprises.
+              </p>
+              <p className="text-muted-foreground mb-6 leading-relaxed">
+                Notre engagement envers l'excellence, la sécurité et la satisfaction client nous distingue dans le secteur. Chaque projet est traité avec précision et professionnalisme.
+              </p>
+              <div className="flex gap-4">
+                <Link href="/quote">
+                  <Button className="bg-primary hover:bg-primary/90 text-foreground">
+                    Demander un devis
+                  </Button>
+                </Link>
+              </div>
+            </div>
+            <div className="relative">
+              <img
+                src="https://private-us-east-1.manuscdn.com/sessionFile/4eTVnU4pOhsFdCckdnHkgi/sandbox/BF3T2RmInvhKswhzbL5wpE-img-2_1771877020000_na1fn_c2VydmljZXMtZWxlY3RyaWNhbC1pbnN0YWxsYXRpb24.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvNGVUVm5VNHBPaHNGZENja2RuSGtnaS9zYW5kYm94L0JGM1QyUm1JbnZoS3N3aHpiTDV3cEUtaW1nLTJfMTc3MTg3NzAyMDAwMF9uYTFmbl9jMlZ5ZG1salpYTXRaV3hsWTNSeWFXTmhiQzFwYm5OMFlXeHNZWFJwYjI0LnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=WXl3JwVCBwwp-rPI5NZ9MNCC6xFq0hIJkoU50vMt6H0ExXUQCV2u0s3LlqCgzVayhtUYO4MwnyRQUJg79EbhA-ZVpfztZYdTM7WJNHshJWHsaseSnzMgkQoyYlq0M1LQfjNwtUSCKeCjPi0RBEwgWveSSwfU29wGQdvgfNUG0RMudK9oEqF~kH-bhr9Y12wTF6LtsLfTOvFvg1hKU6JSwy1iJL0v8iqZVqdbxFDo700Hgmf9YtXUUpXxJaN0ZCtnFDz0eHcSI~EuThxsXClTxO8PJh2N1IHILfIAr1nf~vZKzOkte0wjN5yA4PKmetXcG~AhRzlCEpH1FnkpJ011BQ__"
+                alt="Installation électrique"
+                className="w-full h-auto rounded-lg shadow-lg"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Mission & Values */}
+      <section className="py-16 md:py-24 bg-card">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">Notre Mission et Valeurs</h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="p-8 border border-border rounded-lg">
+              <Award className="w-12 h-12 text-primary mb-4" />
+              <h3 className="text-2xl font-bold mb-4">Notre Mission</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Fournir des services électriques de haute qualité, sûrs et fiables qui dépassent les attentes de nos clients. Nous nous engageons à être le partenaire de confiance pour tous les besoins électriques à Rabat.
+              </p>
+            </div>
+
+            <div className="p-8 border border-border rounded-lg">
+              <Zap className="w-12 h-12 text-primary mb-4" />
+              <h3 className="text-2xl font-bold mb-4">Nos Valeurs</h3>
+              <ul className="space-y-3 text-muted-foreground">
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
+                  <span>Fiabilité et intégrité professionnelle</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
+                  <span>Excellence technique et innovation</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
+                  <span>Sécurité et conformité aux normes</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
+                  <span>Satisfaction client et service réactif</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Experience & Expertise */}
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">Expérience et Expertise</h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="p-8 bg-card border border-border rounded-lg text-center">
+              <div className="text-4xl font-bold text-primary mb-2">+10</div>
+              <p className="text-muted-foreground">Années d'expérience</p>
+            </div>
+
+            <div className="p-8 bg-card border border-border rounded-lg text-center">
+              <div className="text-4xl font-bold text-primary mb-2">500+</div>
+              <p className="text-muted-foreground">Projets complétés</p>
+            </div>
+
+            <div className="p-8 bg-card border border-border rounded-lg text-center">
+              <div className="text-4xl font-bold text-primary mb-2">100%</div>
+              <p className="text-muted-foreground">Satisfaction client</p>
+            </div>
+          </div>
+
+          <div className="mt-12 p-8 bg-gradient-to-r from-primary/10 to-secondary/10 border border-border rounded-lg">
+            <h3 className="text-2xl font-bold mb-4">Domaines d'Expertise</h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <h4 className="font-semibold mb-3 text-primary">Résidentiel</h4>
+                <ul className="space-y-2 text-muted-foreground text-sm">
+                  <li>• Installations électriques complètes</li>
+                  <li>• Rénovations et modernisations</li>
+                  <li>• Mise aux normes</li>
+                  <li>• Dépannage d'urgence</li>
+                </ul>
+              </div>
+              <div>
+                <h4 className="font-semibold mb-3 text-primary">Commercial & Industriel</h4>
+                <ul className="space-y-2 text-muted-foreground text-sm">
+                  <li>• Installations commerciales</li>
+                  <li>• Systèmes électriques complexes</li>
+                  <li>• Maintenance préventive</li>
+                  <li>• Solutions énergie intelligente</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Safety & Standards */}
+      <section className="py-16 md:py-24 bg-card">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">Sécurité et Normes</h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+              <p className="text-muted-foreground mb-6 leading-relaxed">
+                La sécurité est notre priorité absolue. Tous nos travaux respectent strictement les normes électriques marocaines et internationales. Notre équipe est régulièrement formée aux dernières pratiques de sécurité et aux innovations technologiques.
+              </p>
+
+              <div className="space-y-4">
+                {[
+                  "Respect des normes NFC 15-100",
+                  "Équipement de sécurité certifié",
+                  "Assurance responsabilité civile",
+                  "Garantie sur tous les travaux",
+                  "Contrôles qualité réguliers",
+                ].map((item, idx) => (
+                  <div key={idx} className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-primary flex-shrink-0" />
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="relative">
+              <img
+                src="https://private-us-east-1.manuscdn.com/sessionFile/4eTVnU4pOhsFdCckdnHkgi/sandbox/BF3T2RmInvhKswhzbL5wpE-img-4_1771877025000_na1fn_cG9ydGZvbGlvLWNvbW1lcmNpYWwtcHJvamVjdA.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvNGVUVm5VNHBPaHNGZENja2RuSGtnaS9zYW5kYm94L0JGM1QyUm1JbnZoS3N3aHpiTDV3cEUtaW1nLTRfMTc3MTg3NzAyNTAwMF9uYTFmbl9jRzl5ZEdadmJHbHZMV052YlcxbGNtTnBZV3d0Y0hKdmFtVmpkQS5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=Ws9iE3elUH4fZhlC-NADVRUkeSe7CkLs-I5Z3YuB5JmeQSen375UopC-BXUJV2DVpwJPSJ3vcaoWn8633ChxNiSUfizwfcXrdjGuE2WYelWv9ZDvmG~yTcDugVdfpleJeN2GVqJ4Fijo3b37byS8QShSJZnYkhiYZGk9WNtnoXjc9vDDBLOIFibOV1j2MZvxhVqzeYhOtTf7teoNLea1kl4R1AgstHvDCvTIJBGHUoddvJQGupjqKkC~KOg5Dh82VFMmNUer8i595aRdTdcy6tox5bhkjxWRIA-UrUC4yuJEL4OrO6XG6zaD6XVHJkCRis8pTJDd05wsCmdT5-v-jQ__"
+                alt="Commercial project"
+                className="w-full h-auto rounded-lg shadow-lg"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-16 md:py-20 bg-gradient-to-r from-primary/20 to-secondary/20 border-y border-border">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold mb-6">Prêt à travailler avec nous ?</h2>
+          <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+            Contactez-nous pour discuter de vos besoins électriques.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link href="/quote">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-foreground">
+                Demander un devis
+              </Button>
+            </Link>
+            <Button size="lg" variant="outline" onClick={() => window.location.href = 'tel:+212663708108'}>
+              Appeler: 06 63 70 81 08
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+}

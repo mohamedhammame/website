@@ -1,0 +1,257 @@
+import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import FloatingCTA from "@/components/FloatingCTA";
+import { Star, CheckCircle, Zap, Wrench, Shield, Lightbulb, ArrowRight } from "lucide-react";
+
+export default function Home() {
+  const services = [
+    {
+      icon: Zap,
+      title: "Installation électrique",
+      description: "Installations complètes et mises aux normes pour résidentiel et commercial",
+    },
+    {
+      icon: Wrench,
+      title: "Maintenance & dépannage",
+      description: "Interventions rapides pour tous types de problèmes électriques",
+    },
+    {
+      icon: Shield,
+      title: "Tableaux électriques",
+      description: "Installation et modernisation de tableaux électriques sécurisés",
+    },
+    {
+      icon: Lightbulb,
+      title: "Solutions énergie",
+      description: "Systèmes intelligents et efficacité énergétique pour votre domicile",
+    },
+  ];
+
+  const testimonials = [
+    {
+      name: "Ahmed M.",
+      text: "Excellent travail, professionnel et rapide. Je recommande vivement GNS-ELEC.",
+      rating: 5,
+    },
+    {
+      name: "Fatima B.",
+      text: "Service impeccable. L'équipe est très compétente et respectueuse.",
+      rating: 5,
+    },
+    {
+      name: "Hassan K.",
+      text: "Intervention rapide et de qualité. Très satisfait du service.",
+      rating: 5,
+    },
+    {
+      name: "Layla R.",
+      text: "Professionnels sérieux et de confiance. Merci pour votre aide.",
+      rating: 5,
+    },
+  ];
+
+  const features = [
+    { icon: Star, text: "Note 5.0 sur Google" },
+    { icon: CheckCircle, text: "Basé à Rabat" },
+    { icon: Zap, text: "Intervention rapide" },
+    { icon: Shield, text: "Respect des normes" },
+  ];
+
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      <Header />
+      <FloatingCTA />
+
+      {/* Hero Section */}
+      <section className="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden">
+        {/* Background Image */}
+        <div className="absolute inset-0 z-0">
+          <img
+            src="https://private-us-east-1.manuscdn.com/sessionFile/4eTVnU4pOhsFdCckdnHkgi/sandbox/BF3T2RmInvhKswhzbL5wpE-img-1_1771877023000_na1fn_aGVyby1lbGVjdHJpY2FsLXdvcms.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvNGVUVm5VNHBPaHNGZENja2RuSGtnaS9zYW5kYm94L0JGM1QyUm1JbnZoS3N3aHpiTDV3cEUtaW1nLTFfMTc3MTg3NzAyMzAwMF9uYTFmbl9hR1Z5YnkxbGJHVmpkSEpwWTJGc0xYZHZjbXMucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=iLhx88kpz54UoUpMAbuTUf261fySr8JxYNqUshHP~D9hmP2gNymXP7MOOElYdqsNWYV7HC3xbIbzleCepnzle1GwkOwJHHVPYUOsS55tNF45lR4UIvgzgfzebRtUZEqavytPhCp9hoFHYgMzBOODH~kcvRh9pElFD1OahMP995ZYWNC~V1yEHL2JW40FFTupviPsJPyghNL~MarYkN23Ns2Gg1HbxspO5Cr6cyZV7ErZQrisRF1pqW~Jhtlb1hb2Ek-SXXovJzUhBeNkZtyKk~S6BfZ-x6QIQ4BQrJ0q9-36jlBAN7XTrfIcQifit3EQ7~W1TFS8mvCbhkJqKuLN7g__"
+            alt="Electrical work"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-background/40" />
+        </div>
+
+        {/* Content */}
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-2xl">
+            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+              Ingénieur Électricien à Rabat
+            </h1>
+            <p className="text-lg md:text-xl text-muted-foreground mb-8">
+              Solutions électriques professionnelles pour particuliers et entreprises. Installations, maintenance et dépannage avec expertise et sécurité.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Link href="/quote">
+                <Button size="lg" className="bg-primary hover:bg-primary/90 text-foreground gap-2">
+                  Demander un devis
+                  <ArrowRight className="w-5 h-5" />
+                </Button>
+              </Link>
+              <Button size="lg" variant="outline" className="gap-2" onClick={() => window.location.href = 'tel:+212663708108'}>
+                Appeler maintenant
+                <span className="font-semibold">06 63 70 81 08</span>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Trust Section */}
+      <section className="py-12 md:py-16 bg-card border-y border-border">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            {features.map((feature, idx) => {
+              const Icon = feature.icon;
+              return (
+                <div key={idx} className="flex items-center gap-3">
+                  <Icon className="w-6 h-6 text-primary flex-shrink-0" />
+                  <span className="text-sm md:text-base font-medium">{feature.text}</span>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Services Overview */}
+      <section className="py-20 md:py-28">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-5xl font-bold mb-4">Nos Services</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Une gamme complète de solutions électriques adaptées à vos besoins
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {services.map((service, idx) => {
+              const Icon = service.icon;
+              return (
+                <div
+                  key={idx}
+                  className="group p-8 bg-card border border-border rounded-lg hover:border-primary transition-all duration-300 hover:shadow-lg hover:shadow-primary/20"
+                >
+                  <Icon className="w-12 h-12 text-primary mb-4 group-hover:scale-110 transition-transform" />
+                  <h3 className="text-xl font-bold mb-3">{service.title}</h3>
+                  <p className="text-muted-foreground mb-6">{service.description}</p>
+                  <Link href="/services">
+                    <a className="inline-flex items-center gap-2 text-primary hover:text-primary/80 font-medium">
+                      En savoir plus
+                      <ArrowRight className="w-4 h-4" />
+                    </a>
+                  </Link>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="text-center mt-12">
+            <Link href="/services">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-foreground">
+                Voir tous les services
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us */}
+      <section className="py-20 md:py-28 bg-card">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-5xl font-bold mb-12 text-center">Pourquoi nous choisir ?</h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div className="space-y-6">
+              {[
+                { title: "Expertise ingénieur", desc: "Équipe qualifiée avec années d'expérience" },
+                { title: "Respect des délais", desc: "Interventions ponctuelles et efficaces" },
+                { title: "Travail garanti", desc: "Qualité et conformité aux normes" },
+                { title: "Service client réactif", desc: "Disponible pour vos urgences" },
+              ].map((item, idx) => (
+                <div key={idx} className="flex gap-4">
+                  <CheckCircle className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="font-bold mb-1">{item.title}</h3>
+                    <p className="text-muted-foreground">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="relative">
+              <img
+                src="https://private-us-east-1.manuscdn.com/sessionFile/4eTVnU4pOhsFdCckdnHkgi/sandbox/BF3T2RmInvhKswhzbL5wpE-img-3_1771877022000_na1fn_c2VydmljZXMtc21hcnQtZW5lcmd5.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvNGVUVm5VNHBPaHNGZENja2RuSGtnaS9zYW5kYm94L0JGM1QyUm1JbnZoS3N3aHpiTDV3cEUtaW1nLTNfMTc3MTg3NzAyMjAwMF9uYTFmbl9jMlZ5ZG1salpYTXRjMjFoY25RdFpXNWxjbWQ1LnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=QYXX4SccZ9DDAjDGwPfX5xUXHGFi5CGOm5H25tBPmXaS8QPBtaIrrgrm1farRtfw9UKNSKLiL1l3Nfp3CG~iFh2P9ggLaJ-urbymN9InxUGO2gVkyCO7mJY911e7NVWLyFgIn5wci2rMagCmvSNOpMyHHAZ1Tp8Joovm5fN270fJRwT-WvGxtnG4Me-pQ4L7FxMcCf4y7ftiL9huWG7ZvTGFhQOCyavsH9NKoUEcBa3rokHtvoW~VKFt5wULz4a580EZUlrs7fqnCNM6bqxuwesT5Wu9fYMrOC0XbIiYLSndv-MWvF3rRkdPGmxJ1a0skt-Ow1nAjwKq5x3SZ-D4-A__"
+                alt="Smart energy system"
+                className="w-full h-auto rounded-lg"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-20 md:py-28">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <div className="flex items-center justify-center gap-1 mb-4">
+              {[...Array(5)].map((_, i) => (
+                <Star key={i} className="w-5 h-5 fill-primary text-primary" />
+              ))}
+            </div>
+            <h2 className="text-3xl md:text-5xl font-bold mb-4">Note 5.0 sur Google</h2>
+            <p className="text-lg text-muted-foreground">Basé sur 4 avis vérifiés</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {testimonials.map((testimonial, idx) => (
+              <div key={idx} className="p-6 bg-card border border-border rounded-lg">
+                <div className="flex gap-1 mb-4">
+                  {[...Array(testimonial.rating)].map((_, i) => (
+                    <Star key={i} className="w-4 h-4 fill-primary text-primary" />
+                  ))}
+                </div>
+                <p className="text-muted-foreground mb-4 italic">"{testimonial.text}"</p>
+                <p className="font-semibold">{testimonial.name}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="text-center mt-12">
+            <Link href="/reviews">
+              <Button size="lg" variant="outline">
+                Voir tous les avis
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 md:py-28 bg-gradient-to-r from-primary/20 to-secondary/20 border-y border-border">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-5xl font-bold mb-6">Prêt à commencer ?</h2>
+          <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+            Contactez-nous dès aujourd'hui pour une consultation gratuite et un devis sans engagement.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link href="/quote">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-foreground">
+                Demander un devis
+              </Button>
+            </Link>
+            <Button size="lg" variant="outline" onClick={() => window.location.href = 'tel:+212663708108'}>
+              Appeler: 06 63 70 81 08
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+}
